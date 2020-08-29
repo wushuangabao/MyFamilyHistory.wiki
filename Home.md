@@ -1,1 +1,1 @@
-Welcome to the MyFamilyHistory wiki!
+小说创作QQ群：1062881682
